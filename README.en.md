@@ -4,7 +4,7 @@
 
 | | Version | Download |
 |---|---|---|
-| **Android** | 0.7.13 | [Download · 29 MB](https://github.com/STRIZH-SOFT/APK/releases/download/android/strizh-arm64.apk) · [Universal · 81 MB](https://github.com/STRIZH-SOFT/APK/releases/download/android/strizh.apk) |
+| **Android** | 0.7.15 | [Download · 30 MB](https://github.com/STRIZH-SOFT/APK/releases/download/android/strizh-arm64.apk) · [Universal · 83 MB](https://github.com/STRIZH-SOFT/APK/releases/download/android/strizh.apk) |
 | **Windows** 10 and 11 | 0.2.80 | [Installer](https://github.com/STRIZH-SOFT/APK/releases/download/windows/strizh-windows-setup.exe) |
 | **Linux** Debian, Ubuntu | 0.1.46 | [Download .deb](https://github.com/STRIZH-SOFT/APK/releases/download/linux/strizh-linux.deb) |
 
